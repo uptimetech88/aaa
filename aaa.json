@@ -1,1 +1,7 @@
-{}
+{
+    "bundle_id": "com.foldlightpost.game",
+    "system": "ios",
+    "inStore": "true",
+    "AfDevKey": "PACm842XEnU8wcRAKLT5sW",
+    "AfAppleID": "6841839146"
+}
